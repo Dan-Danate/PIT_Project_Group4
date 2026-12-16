@@ -1,0 +1,93 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BACKGROUND ===== */
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 20% 20%, #55218c, transparent 35%),
+        radial-gradient(circle at 80% 80%, #123d65, transparent 40%),
+        #090b1c;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    text-align: center;
+}
+
+/* ===== GROUP TITLE ===== */
+h1 {
+    font-size: 45px;
+    letter-spacing: 4px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px #a855f7,
+                 0 0 30px #7c3aed;
+}
+
+/* ===== SUBTITLE ===== */
+h3 {
+    font-size: 22px;
+    color: #67e8f9;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+/* ===== MEMBER BUTTONS ===== */
+button {
+    display: block;
+    width: 260px;
+    padding: 18px;
+    margin: 12px;
+    border: 1px solid #a78bfa;
+    border-radius: 15px;
+    background: rgba(139, 92, 246, 0.13);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: all 0.35s ease;
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.15);
+}
+
+/* ===== HOVER EFFECT ===== */
+button:hover {
+    background: linear-gradient(135deg, #9333ea, #2563eb);
+    border-color: #67e8f9;
+    transform: translateY(-6px) scale(1.04);
+    box-shadow: 0 0 15px #a855f7,
+                0 0 30px rgba(103, 232, 249, 0.4);
+}
+
+/* ===== CLICK EFFECT ===== */
+button:active {
+    transform: scale(0.96);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media screen and (max-width: 600px) {
+
+    h1 {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    button {
+        width: 90%;
+        max-width: 280px;
+    }
+}

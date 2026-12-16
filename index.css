@@ -1,0 +1,181 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left, #31206b, transparent 40%),
+        radial-gradient(circle at bottom right, #123b59, transparent 40%),
+        #090d1f;
+    color: #ffffff;
+    text-align: center;
+    min-height: 100vh;
+    padding: 35px 20px;
+}
+
+/* ===== GREETINGS ===== */
+h1 {
+    font-size: 55px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    color: #ffffff;
+    margin-top: 35px;
+    text-shadow: 0 0 15px #9b5cff,
+                 0 0 35px #6545ff;
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #9b5cff;
+    }
+    to {
+        text-shadow: 0 0 25px #00d9ff,
+                     0 0 40px #8b5cf6;
+    }
+}
+
+/* ===== WELCOME MESSAGE ===== */
+h2:first-of-type {
+    font-size: 23px;
+    color: #9beaff;
+    margin: 15px 0 40px;
+    letter-spacing: 2px;
+}
+
+/* ===== ABOUT SECTION ===== */
+h3 {
+    color: #c4a5ff;
+    font-size: 26px;
+    margin: 25px 0 15px;
+    letter-spacing: 2px;
+}
+
+p {
+    max-width: 700px;
+    margin: 15px auto;
+    padding: 22px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(151, 120, 255, 0.4);
+    border-radius: 15px;
+    color: #d8d9f5;
+    line-height: 1.9;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* ===== PROJECTS ===== */
+h2:nth-of-type(2) {
+    color: #00d9ff;
+    font-size: 32px;
+    margin: 55px 0 25px;
+    letter-spacing: 3px;
+}
+
+/* ===== PROJECT BUTTONS ===== */
+button {
+    width: 160px;
+    padding: 18px;
+    margin: 12px;
+    border: 1px solid #a78bfa;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #5133a6, #24205c);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.25);
+}
+
+button:hover {
+    transform: translateY(-8px) scale(1.05);
+    background: linear-gradient(135deg, #00bcd4, #6545ff);
+    border-color: #00eaff;
+    box-shadow: 0 0 15px #00d9ff,
+                0 0 30px rgba(0, 217, 255, 0.4);
+}
+
+/* ===== THANK YOU ===== */
+h2:last-of-type {
+    color: #ffffff;
+    font-size: 35px;
+    letter-spacing: 5px;
+    margin: 60px auto 25px;
+    padding: 30px 15px;
+    border-top: 2px solid #8b5cf6;
+    border-bottom: 2px solid #00d9ff;
+    text-shadow: 0 0 15px #8b5cf6;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    max-width: 700px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(139, 92, 246, 0.4);
+    border-radius: 20px;
+    color: #c4b5fd;
+    line-height: 2;
+    box-shadow: 0 0 25px rgba(139, 92, 246, 0.12);
+}
+
+footer ul {
+    list-style: none;
+    margin-top: 12px;
+}
+
+footer li {
+    color: #e0e7ff;
+    transition: 0.3s;
+}
+
+footer li:hover {
+    color: #00d9ff;
+    letter-spacing: 2px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 38px;
+        letter-spacing: 3px;
+    }
+
+    h2:first-of-type {
+        font-size: 18px;
+    }
+
+    h2:nth-of-type(2) {
+        font-size: 26px;
+    }
+
+    h2:last-of-type {
+        font-size: 27px;
+    }
+
+    p {
+        font-size: 14px;
+        padding: 18px;
+    }
+
+    button {
+        width: 80%;
+        max-width: 250px;
+    }
+
+    footer {
+        padding: 22px;
+    }
+}

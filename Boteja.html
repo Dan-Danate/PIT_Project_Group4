@@ -1,19 +1,102 @@
 <!DOCTYPE html>
 <html>
 <head>
-<h1>MY PERSONAL INFORMATION</h1>
+    <title>About Me</title>
+     <link rel="stylesheet" href="Boteja.css">
+    
 </head>
+
 <body>
 
-<P>Name: Princess Loraine Kriz Boteja</p>
-<p>Age: 18 year's old</p>
-<p>Addres: Purok 2, Pines Oroquieta City</p>
-<p>Course: BSIT- 1B</p>
+    <h1>About Myself</h1>
+    <p>Name: Princess Loraine Kriz Boteja</p>
+    <p>Student ID: 2026306789</p>
+    <p>Course: BS Information Technology</p>
+    <p>Section: BSIT 1B</p>
+</section>
+    <p>
+        Hello my nickname is kringkring, a cute, a bubbly girl, a lola's girl.I love music, and a yearner.
+    </p>
+    <img src="ef79d863-69e9-4e0e-b7e7-6348a26504ec.jpg" alt="actual book borrowed results" width="500">
+<h2>Assigned Situation Problem</h2>
+<p>A restaurant records its sales for 10 days. Create a program that analyzes the sales and counts how many days reached ₱3,000 or above.</p>
 
-<h2>DESCRIPTION:</h2>
+<h2>C Source Code</h2>
+<pre><code>
+    
+    #include &lt;stdio.h&gt;
 
-<P>Hello my nickname is kringkring, a cute, a bubbly girl, a lola's girl.I love music, and a yearner.</P>
-   <img src="https://lh3.googleusercontent.com/a/ACg8ocI80ej5lFJRzXOr5TwvUqobfH_e-J-ayPp3HhG5bnSiJjs356dEIg=s83-c-mo"
-   width="100"
+   int main() {
+    double sales[10];
+    double total = 0, average;
+    double highest, lowest;
+    int count = 0;
+
+    printf("RESTAURANT SALES ANALYSIS\n");
+    printf("=========================\n");
+
+    // Input sales for 10 days
+    for (int i = 0; i < 10; i++) {
+        printf("Enter sales for Day %d: P", i + 1);
+        scanf("%lf", &sales[i]);
+    }
+
+    // Initialize highest and lowest
+    highest = sales[0];
+    lowest = sales[0];
+
+    // Calculate total, highest, lowest, and count
+    for (int i = 0; i < 10; i++) {
+        total += sales[i];
+
+        if (sales[i] > highest) {
+            highest = sales[i];
+        } else if (sales[i] < lowest) {
+            lowest = sales[i];
+        }
+
+        if (sales[i] >= 3000) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    // Calculate average
+    average = total / 10;
+
+    // Display results
+    printf("\n===== SALES REPORT =====\n");
+
+    printf("\nDaily Sales:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Day %d: P%.2f\n", i + 1, sales[i]);
+    }
+
+    printf("\nTotal Sales: P%.2f\n", total);
+    printf("Average Sales: P%.2f\n", average);
+    printf("Highest Sales: P%.2f\n", highest);
+    printf("Lowest Sales: P%.2f\n", lowest);
+
+    printf("Days with sales of P3000 or above: %d\n", count);
+
+    return 0;
+}
+
+</code></pre>
+<h2>Program Output</h2>
+
+    <img src="Screenshot 2026-12-15 174245.png" alt="actual book borrowed results" width="500">
+    <img src="Screenshot 2026-12-15 174307.png" alt="actual book borrowed results" width="500">
+ <hr>
+        <a href="IT112.html" class="back-button">
+            Back to Group 4
+        </a>
+    <h1> THANK YOU!</h1>
+     
+    
 </body>
-</html>
+</html> 
+
+ 
