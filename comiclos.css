@@ -1,0 +1,43 @@
+/* General Theme */
+ body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(#483D8B, #320779, #270066 , #140033 );
+    color: #927bb7;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Main Heading */
+h1 {
+  font-size: 32px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px #69499c
+}
+
+/* Profile Image */
+img {
+ border: 2px solid rgb(48, 13, 103);
+  background-color: #483D8B
+  border-radius: 10px;
+}
+
+/* 
+/* BACK BUTTON */
+.back-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #9333ea, #6b21a8);
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #20033b;
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #450780;
+    padding: 80px;
+}
