@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profile</title>
+    <link rel="stylesheet" href="dumaran.css">
 </head>
 <body>
     <h1>MY PROFILE</h1>
@@ -16,9 +17,36 @@
     <h2><strong>Assigned Situation Problem</strong></h2>
     <p>A teacher records the number of pages read by 10 students. Create a program that analyzes the number of pages and counts how many students read 50 pages or above.</p>
     <h3>C Source Code</h3>
-    <img src="images/dumarancode.png" alt="dumarancode">
-    <img src="images/dumaranresult.png" alt="dumaranresult">
-    <button id="Buttonindex" onclick="location.href='index.html';">Home</button>
-    <button id="ButtonIT112" onclick="location.href='IT112.html';">IT-112</button>
+    <pre><code>
+    #include &lt;stdio.h&gt;
+
+    int main()
+    {
+        int pages[10];
+        int count = 0;
+
+        printf("Number of Pages read by: \n");
+        for (int i = 0; i < 10; i++) 
+        {
+            printf("Student %d: ", i + 1);
+            scanf("%d", &pages[i]);
+                
+            if (pages[i] >= 10)
+            {
+                count++;
+            }
+        }
+        printf("\nNumber of students who read 50 pages or above: %d\n", count);
+
+        return 0;
+    }
+
+    </code></pre>
+    <h3>Program Output </h3>
+        <img src="images/dumaranresult.png" alt="dumaranresult">
+        <hr>
+            <a href="IT112.html" class="back-button">
+                Back to Group 4
+            </a>
 </body>
 </html>
